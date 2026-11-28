@@ -2,7 +2,7 @@
 
 Duman ve sıcaklık sensörlerini ADC ile okuyan, eşik değerlerine göre **NORMAL / ÖN ALARM / ALARM / HATA** durumlarına karar veren, LED ve buzzer çıkışlarını süren, olayları zaman damgasıyla UART'tan bildiren gömülü yazılım.
 
-Hazırlayan: Hatice Serra Şerefoğlu · Eleks Yangın – Gömülü Yazılım Teknik Değerlendirme
+
 
 ---
 
