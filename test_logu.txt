@@ -1,0 +1,198 @@
+=~=~=~=~=~=~=~=~=~=~=~= PuTTY log 2026.11.28 15:37:44 =~=~=~=~=~=~=~=~=~=~=~=
+t=212 duman=1600 (3.2 %/ft) sicaklik=994 (30 C) durum=ALARM
+t=213 duman=1600 (3.2 %/ft) sicaklik=994 (30 C) durum=ALARM
+t=214 duman=1600 (3.2 %/ft) sicaklik=989 (29 C) durum=ALARM
+t=215 dumat=285 duman=1600 (3.2 %/ft) sicaklik=988 (29 C) durum=ALARM
+t=286 duman=1600 (3.2 %/ft) sicaklik=986 (29 C) durum=ALARM
+t=287 duman=1600 (3.2 %/ft) sicaklik=989 (29 C) durum=ALARM
+t=288 duman=1600 (3.2 %/ft) sicaklik=992 (29 C) durum=ALARM
+t=289 duman=1600 (3.2 %/ft) sicaklik=988 (29 C) durum=ALARM
+
+Yangin Alarm Sistemi basladi
+Komutlar: D <deger>, S <deger>, G (gercek), W (watchdog testi)
+[00:00:01] OLAY: NORMAL -> ON_ALARM (duman=1.7 %/ft, sicaklik=30 C)
+t=1 duman=1040 (1.7 %/ft) sicaklik=997 (30 C) durum=ON_ALARM
+t=2 duman=1035 (1.7 %/ft) sicaklik=993 (30 C) durum=ON_ALARM
+t=3 duman=999 (1.6 %/ft) sicaklik=1032 (33 C) durum=ON_ALARM
+t=4 duman=1016 (1.7 %/ft) sicaklik=1024 (32 C) durum=ON_ALARM
+t=5 duman=1036 (1.7 %/ft) sicaklik=996 (30 C) durum=ON_ALARM
+t=6 duman=1029 (1.7 %/ft) sicaklik=987 (29 C) durum=ON_ALARM
+t=7 duman=1037 (1.7 %/ft) sicaklik=996 (30 C) durum=ON_ALARM
+t=8 duman=1036 (1.7 %/ft) sicaklik=994 (30 C) durum=ON_ALARM
+t=9 duman=1043 (1.8 %/ft) sicaklik=1000 (30 C) durum=ON_ALARM
+t=10 duman=1033 (1.7 %/ft) sicaklik=991 (29 C) durum=ON_ALARM
+t=11 duman=1037 (1.7 %/ft) sicaklik=993 (30 C) durum=ON_ALARM
+t=12 duman=1036 (1.7 %/ft) sicaklik=994 (30 C) durum=ON_ALARM
+t=13 duman=1020 (1.7 %/ft) sicaklik=1015 (31 C) durum=ON_ALARM
+Dt=14 duman=1029 (1.7 %/ft) sicaklik=989 (29 C) durum=ON_ALARM
+500t=15 duman=1029 (1.7 %/ft) sicaklik=1001 (30 C) durum=ON_ALARM
+
+>> SIM duman = 500
+[00:00:16] OLAY: ON_ALARM -> NORMAL (duman=0.3 %/ft, sicaklik=30 C)
+t=16 duman=500 (0.3 %/ft) sicaklik=997 (30 C) durum=NORMAL
+t=17 duman=500 (0.3 %/ft) sicaklik=996 (30 C) durum=NORMAL
+t=18 duman=500 (0.3 %/ft) sicaklik=990 (29 C) durum=NORMAL
+t=19 duman=500 (0.3 %/ft) sicaklik=996 (30 C) durum=NORMAL
+D1t=20 duman=500 (0.3 %/ft) sicaklik=998 (30 C) durum=NORMAL
+t=21 duman=500 (0.3 %/ft) sicaklik=992 (29 C) durum=NORMAL
+D 1t=22 duman=500 (0.3 %/ft) sicaklik=988 (29 C) durum=NORMAL
+600
+>> SIM duman = 1
+[00:00:23] OLAY: NORMAL -> HATA (duman=0.0 %/ft, sicaklik=30 C)
+t=23 duman=1 (0.0 %/ft) sicaklik=999 (30 C) durum=HATA
+t=24 duman=1 (0.0 %/ft) sicaklik=989 (29 C) durum=HATA
+t=25 duman=1 (0.0 %/ft) sicaklik=994 (30 C) durum=HATA
+t=26 duman=1 (0.0 %/ft) sicaklik=1000 (30 C) durum=HATA
+t=27 duman=1 (0.0 %/ft) sicaklik=996 (30 C) durum=HATA
+[00:00:28] Sifirlama butonuna basildi
+t=28 duman=1 (0.0 %/ft) sicaklik=1019 (32 C) durum=HATA
+t=29 duman=1 (0.0 %/ft) sicaklik=992 (29 C) durum=HATA
+t=30 duman=1 (0.0 %/ft) sicaklik=993 (30 C) durum=HATA
+t=31 duman=1 (0.0 %/ft) sicaklik=989 (29 C) durum=HATA
+D 5t=32 duman=1 (0.0 %/ft) sicaklik=997 (30 C) durum=HATA
+00
+>> SIM duman = 500
+[00:00:33] OLAY: HATA -> NORMAL (duman=0.3 %/ft, sicaklik=30 C)
+t=33 duman=500 (0.3 %/ft) sicaklik=999 (30 C) durum=NORMAL
+t=34 duman=500 (0.3 %/ft) sicaklik=990 (29 C) durum=NORMAL
+t=35 duman=500 (0.3 %/ft) sicaklik=989 (29 C) durum=NORMAL
+t=36 duman=500 (0.3 %/ft) sicaklik=999 (30 C) durum=NORMAL
+[00:00:37] Sifirlama butonuna basildi
+t=37 duman=500 (0.3 %/ft) sicaklik=1000 (30 C) durum=NORMAL
+t=38 duman=500 (0.3 %/ft) sicaklik=991 (29 C) durum=NORMAL
+t=39 duman=500 (0.3 %/ft) sicaklik=990 (29 C) durum=NORMAL
+t=40 duman=500 (0.3 %/ft) sicaklik=1031 (33 C) durum=NORMAL
+t=41 duman=500 (0.3 %/ft) sicaklik=1001 (30 C) durum=NORMAL
+t=42 duman=500 (0.3 %/ft) sicaklik=1029 (32 C) durum=NORMAL
+t=43 duman=500 (0.3 %/ft) sicaklik=1001 (30 C) durum=NORMAL
+t=44 duman=500 (0.3 %/ft) sicaklik=1008 (31 C) durum=NORMAL
+D 2t=45 duman=500 (0.3 %/ft) sicaklik=988 (29 C) durum=NORMAL
+6t=46 duman=500 (0.3 %/ft) sicaklik=1001 (30 C) durum=NORMAL
+00
+>> SIM duman = 2600
+[00:00:47] OLAY: NORMAL -> ON_ALARM (duman=5.9 %/ft, sicaklik=29 C)
+t=47 duman=2600 (5.9 %/ft) sicaklik=991 (29 C) durum=ON_ALARM
+Dt=48 duman=2600 (5.9 %/ft) sicaklik=1001 (30 C) durum=ON_ALARM
+ 500[00:00:49] OLAY: ON_ALARM -> ALARM (duman=5.9 %/ft, sicaklik=30 C)
+t=49 duman=2600 (5.9 %/ft) sicaklik=994 (30 C) durum=ALARM
+
+>> SIM duman = 500
+t=50 duman=500 (0.3 %/ft) sicaklik=997 (30 C) durum=ALARM
+D1t=51 duma6n=500 (0.3 %/ft) sicaklik=989 (29 C) durum=ALARM
+00
+>> SIM duman = 1600
+t=52 duman=1600 (3.2 %/ft) sicaklik=996 (30 C) durum=ALARM
+t=53 duman=1600 (3.2 %/ft) sicaklik=995 (30 C) durum=ALARM
+t=54 duman=1600 (3.2 %/ft) sicaklik=992 (29 C) durum=ALARM
+[00:00:55] Sifirlama butonuna basildi
+t=55 duman=1600 (3.2 %/ft) sicaklik=1000 (30 C) durum=ALARM
+t=56 duman=1600 (3.2 %/ft) sicaklik=1002 (30 C) durum=ALARM
+tD=57 duman=1600 (3.2 %/ft) sicaklik=993 (30 C) durum=ALARM
+ 50
+>> SIM duman = 50
+t=58 duman=50 (0.0 %/ft) sicaklik=993 (30 C) durum=ALARM
+t=59 duman=50 (0.0 %/ft) sicaklik=1008 (31 C) durum=ALARM
+t=60 duman=50 (0.0 %/ft) sicaklik=999 (30 C) durum=ALARM
+t=61 duman=50 (0.0 %/ft) sicaklik=990 (29 C) durum=ALARM
+S 14t=62 duman=50 (0.0 %/ft) sicaklik=1006 (31 C) durum=ALARM
+00
+>> SIM sicaklik = 1400
+t=63 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=64 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=65 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+Xt=66 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=67 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+Xt=68 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+
+>> Komutlar: D <0-4095>, S <0-4095>, G, W
+t=69 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=70 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=71 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+D t=72 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+AB t=73 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+ t=74 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+D t=75 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+abc
+>> Gecersiz sayi: D D abc
+t=76 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=77 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=78 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=79 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=80 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+wt=81 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+ Wt=82 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+
+>> Program kilitleniyor, watchdog 2 s icinde resetleyecek...
+
+!!! Son reset WATCHDOG tarafindan yapildi !!!
+
+Yangin Alarm Sistemi basladi
+Komutlar: D <deger>, S <deger>, G (gercek), W (watchdog testi)
+[00:00:01] OLAY: NORMAL -> ON_ALARM (duman=1.7 %/ft, sicaklik=29 C)
+t=1 duman=1028 (1.7 %/ft) sicaklik=988 (29 C) durum=ON_ALARM
+t=2 duman=1034 (1.7 %/ft) sicaklik=990 (29 C) durum=ON_ALARM
+t=3 duman=1026 (1.7 %/ft) sicaklik=998 (30 C) durum=ON_ALARM
+t=4 duman=1036 (1.7 %/ft) sicaklik=989 (29 C) durum=ON_ALARM
+t=5 duman=1020 (1.7 %/ft) sicaklik=997 (30 C) durum=ON_ALARM
+t=6 duman=1041 (1.7 %/ft) sicaklik=997 (30 C) durum=ON_ALARM
+t=7 duman=1037 (1.7 %/ft) sicaklik=992 (29 C) durum=ON_ALARM
+t=8 duman=1030 (1.7 %/ft) sicaklik=987 (29 C) durum=ON_ALARM
+t=9 duman=1032 (1.7 %/ft) sicaklik=989 (29 C) durum=ON_ALARM
+t=10 duman=1028 (1.7 %/ft) sicaklik=986 (29 C) durum=ON_ALARM
+t=11 duman=1028 (1.7 %/ft) sicaklik=986 (29 C) durum=ON_ALARM
+t=12 duman=1018 (1.7 %/ft) sicaklik=1004 (30 C) durum=ON_ALARM
+t=13 duman=1032 (1.7 %/ft) sicaklik=988 (29 C) durum=ON_ALARM
+t=14 duman=1021 (1.7 %/ft) sicaklik=1007 (31 C) durum=ON_ALARM
+t=15 duman=1042 (1.7 %/ft) sicaklik=998 (30 C) durum=ON_ALARM
+t=16 duman=1044 (1.8 %/ft) sicaklik=1000 (30 C) durum=ON_ALARM
+t=17 duman=1028 (1.7 %/ft) sicaklik=993 (30 C) durum=ON_ALARM
+t=18 duman=1035 (1.7 %/ft) sicaklik=991 (29 C) durum=ON_ALARM
+t=19 duman=1030 (1.7 %/ft) sicaklik=986 (29 C) durum=ON_ALARM
+t=20 duman=1045 (1.8 %/ft) sicaklik=998 (30 C) durum=ON_ALARM
+t=21 duman=1033 (1.7 %/ft) sicaklik=987 (29 C) durum=ON_ALARM
+t=22 duman=1032 (1.7 %/ft) sicaklik=988 (29 C) durum=ON_ALARM
+t=23 duman=1032 (1.7 %/ft) sicaklik=990 (29 C) durum=ON_ALARM
+t=24 duman=1056 (1.8 %/ft) sicaklik=1007 (31 C) durum=ON_ALARM
+t=25 duman=1032 (1.7 %/ft) sicaklik=992 (29 C) durum=ON_ALARM
+t=26 duman=1033 (1.7 %/ft) sicaklik=989 (29 C) durum=ON_ALARM
+t=27 duman=1031 (1.7 %/ft) sicaklik=993 (30 C) durum=ON_ALARM
+t=28 duman=1029 (1.7 %/ft) sicaklik=984 (29 C) durum=ON_ALARM
+t=29 duman=1031 (1.7 %/ft) sicaklik=989 (29 C) durum=ON_ALARM
+t=30 duman=1058 (1.8 %/ft) sicaklik=1007 (31 C) durum=ON_ALARM
+t=31 duman=1035 (1.7 %/ft) sicaklik=992 (29 C) durum=ON_ALARM
+t=32 duman=1029 (1.7 %/ft) sicaklik=991 (29 C) durum=ON_ALARM
+t=33 duman=1028 (1.7 %/ft) sicaklik=988 (29 C) durum=ON_ALARM
+t=34 duman=1036 (1.7 %/ft) sicaklik=992 (29 C) durum=ON_ALARM
+t=35 duman=1032 (1.7 %/ft) sicaklik=988 (29 C) durum=ON_ALARM
+t=36 duman=1041 (1.7 %/ft) sicaklik=995 (30 C) durum=ON_ALARM
+t=37 duman=1030 (1.7 %/ft) sicaklik=987 (29 C) durum=ON_ALARM
+t=38 duman=1030 (1.7 %/ft) sicaklik=1013 (31 C) durum=ON_ALARM
+t=39 duman=1030 (1.7 %/ft) sicaklik=988 (29 C) durum=ON_ALARM
+t=40 duman=1038 (1.7 %/ft) sicaklik=993 (30 C) durum=ON_ALARM
+t=41 duman=1022 (1.7 %/ft) sicaklik=996 (30 C) durum=ON_ALARM
+t=42 duman=1034 (1.7 %/ft) sicaklik=990 (29 C) durum=ON_ALARM
+t=43 duman=1038 (1.7 %/ft) sicaklik=993 (30 C) durum=ON_ALARM
+t=44 duman=1031 (1.7 %/ft) sicaklik=989 (29 C) durum=ON_ALARM
+t=45 duman=1042 (1.7 %/ft) sicaklik=994 (30 C) durum=ON_ALARM
+t=46 duman=1032 (1.7 %/ft) sicaklik=989 (29 C) durum=ON_ALARM
+t=47 duman=1029 (1.7 %/ft) sicaklik=988 (29 C) durum=ON_ALARM
+t=48 duman=1018 (1.7 %/ft) sicaklik=1001 (30 C) durum=ON_ALARM
+t=49 duman=1042 (1.7 %/ft) sicaklik=997 (30 C) durum=ON_ALARM
+t=50 duman=1034 (1.7 %/ft) sicaklik=991 (29 C) durum=ON_ALARM
+t=51 duman=1035 (1.7 %/ft) sicaklik=992 (29 C) durum=ON_ALARM
+t=52 duman=1032 (1.7 %/ft) sicaklik=988 (29 C) durum=ON_ALARM
+t=53 duman=1031 (1.7 %/ft) sicaklik=987 (29 C) durum=ON_ALARM
+t=54 duman=1031 (1.7 %/ft) sicaklik=986 (29 C) durum=ON_ALARM
+t=55 duman=1031 (1.7 %/ft) sicaklik=989 (29 C) durum=ON_ALARM
+t=56 duman=1036 (1.7 %/ft) sicaklik=993 (30 C) durum=ON_ALARM
+t=57 duman=1031 (1.7 %/ft) sicaklik=989 (29 C) durum=ON_ALARM
+t=58 duman=1031 (1.7 %/ft) sicaklik=989 (29 C) durum=ON_ALARM
+t=59 duman=1031 (1.7 %/ft) sicaklik=991 (29 C) durum=ON_ALARM
+t=60 duman=1045 (1.8 %/ft) sicaklik=996 (30 C) durum=ON_ALARM
+t=61 duman=1031 (1.7 %/ft) sicaklik=991 (29 C) durum=ON_ALARM
+t=62 duman=1036 (1.7 %/ft) sicaklik=993 (30 C) durum=ON_ALARM
+t=63 duman=1034 (1.7 %/ft) sicaklik=991 (29 C) durum=ON_ALARM
+t=64 duman=1031 (1.7 %/ft) sicaklik=988 (29 C) durum=ON_ALARM
+t=65 duman=1033 (1.7 %/ft) sicaklik=989 (29 C) durum=ON_ALARM
+t=66 duman=1042 (1.7 %/ft) sicaklik=998 (30 C) durum=ON_ALARM
+t

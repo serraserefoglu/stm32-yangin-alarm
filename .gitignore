@@ -1,0 +1,12 @@
+# STM32CubeIDE derleme çıktıları
+Debug/
+Release/
+
+# PC birim testi çıktısı
+test/test_yangin
+*.o
+*.exe
+
+# IDE / kullanıcıya özel
+*.launch
+.settings/

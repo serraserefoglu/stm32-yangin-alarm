@@ -1,0 +1,223 @@
+=~=~=~=~=~=~=~=~=~=~=~= PuTTY log 2026.11.28 15:40:58 =~=~=~=~=~=~=~=~=~=~=~=
+t=68 duman=1033 (1.7 %/ft) sicaklik=991 (29 C) durum=ON_ALARM
+t=69 duman=1040 (1.7 %/ft) sicaklik=999 (30 C) durum=ON_ALt=104 duman=1031 (1.7 %/ft) sicaklik=994 (30 C) durum=ON_ALARM
+t=105 duman=1035 (1.7 %/ft) sicaklik=992 (29 C) durum=ON_ALARM
+t=106 duman=1030 (1.7 %/ft) sicaklik=993 (30 C) durum=ON_ALARM
+t=107 duman=1027 (1.7 %/ft) sicaklik=986 (29 C) durum=ON_ALARM
+t=108 duman=1029 (1.7 %/ft) sicaklik=987 (29 C) durum=ON_ALARM
+t=109 duman=1026 (1.7 %/ft) sicaklik=995 (30 C) durum=ON_ALARM
+t=110 duman=1034 (1.7 %/ft) sicaklik=992 (29 C) durum=ON_ALARM
+t=111 duman=1028 (1.7 %/ft) sicaklik=988 (29 C) durum=ON_ALARM
+t=112 duman=1030 (1.7 %/ft) sicaklik=990 (29 C) durum=ON_ALARM
+t=113 duman=1019 (1.7 %/ft) sicaklik=998 (30 C) durum=ON_ALARM
+[00:01:54] Sifirlama butonuna basildi
+t=114 duman=1028 (1.7 %/ft) sicaklik=987 (29 C) durum=ON_ALARM
+t=115 duman=1033 (1.7 %/ft) sicaklik=989 (29 C) durum=ON_ALARM
+t=116 duman=1036 (1.7 %/ft) sicaklik=991 (29 C) durum=ON_ALARM
+t=117 duman=1031 (1.7 %/ft) sicaklik=989 (29 C) durum=ON_ALARM
+t=118 duman=1036 (1.7 %/ft) sicaklik=991 (29 C) durum=ON_ALARM
+t=119 duman=1038 (1.7 %/ft) sicaklik=995 (30 C) durum=ON_ALARM
+
+t=120 duman=1034 (1.7 %/ft) sicaklik=990 (29 C) durum=ON_ALARM
+t=121 duman=1025 (1.7 %/ft) sicaklik=990 (29 C) durum=ON_ALARM
+t=122 duman=1010 (1.7 %/ft) sicaklik=1019 (32 C) durum=ON_ALARM
+Dt=123 duman=1023 (1.7 %/ft) sicaklik=998 (30 C) durum=ON_ALARM
+ 5t=124 duman=1035 (1.7 %/ft) sicaklik=992 (29 C) durum=ON_ALARM
+00
+>> SIM duman = 500
+[00:02:05] OLAY: ON_ALARM -> NORMAL (duman=0.3 %/ft, sicaklik=30 C)
+t=125 duman=500 (0.3 %/ft) sicaklik=1004 (30 C) durum=NORMAL
+t=126 duman=500 (0.3 %/ft) sicaklik=991 (29 C) durum=NORMAL
+t=127 duman=500 (0.3 %/ft) sicaklik=991 (29 C) durum=NORMAL
+Dt=128 duman=500 (0.3 %/ft) sicaklik=999 (30 C) durum=NORMAL
+ 1600
+>> SIM duman = 1600
+[00:02:09] OLAY: NORMAL -> ON_ALARM (duman=3.2 %/ft, sicaklik=29 C)
+t=129 duman=1600 (3.2 %/ft) sicaklik=988 (29 C) durum=ON_ALARM
+t=130 duman=1600 (3.2 %/ft) sicaklik=985 (29 C) durum=ON_ALARM
+D[00:02:11] OLAY: ON_ALARM -> ALARM (duman=3.2 %/ft, sicaklik=31 C)
+t=131 duman=1600 (3.2 %/ft) sicaklik=1011 (31 C) durum=ALARM
+ 1 t=132 duman=1600 (3.2 %/ft) sicaklik=1021 (32 C) durum=ALARM
+500
+>> SIM duman = 500
+t=133 duman=500 (0.3 %/ft) sicaklik=993 (30 C) durum=ALARM
+t=134 duman=500 (0.3 %/ft) sicaklik=1001 (30 C) durum=ALARM
+t=135 duman=500 (0.3 %/ft) sicaklik=1002 (30 C) durum=ALARM
+[00:02:16] Sifirlama butonuna basildi
+[00:02:16] OLAY: ALARM -> NORMAL (duman=0.3 %/ft, sicaklik=31 C)
+t=136 duman=500 (0.3 %/ft) sicaklik=1007 (31 C) durum=NORMAL
+t=137 duman=500 (0.3 %/ft) sicaklik=1006 (31 C) durum=NORMAL
+t=138 duman=500 (0.3 %/ft) sicaklik=992 (29 C) durum=NORMAL
+Dt=139 duman=500 (0.3 %/ft) sicaklik=993 (30 C) durum=NORMAL
+ 50
+>> SIM duman = 50
+[00:02:20] OLAY: NORMAL -> HATA (duman=0.0 %/ft, sicaklik=30 C)
+t=140 duman=50 (0.0 %/ft) sicaklik=997 (30 C) durum=HATA
+t=141 duman=50 (0.0 %/ft) sicaklik=987 (29 C) durum=HATA
+t=142 duman=50 (0.0 %/ft) sicaklik=988 (29 C) durum=HATA
+t=143 duman=50 (0.0 %/ft) sicaklik=1000 (30 C) durum=HATA
+S t=144 duman=50 (0.0 %/ft) sicaklik=991 (29 C) durum=HATA
+1400t=145 duman=50 (0.0 %/ft) sicaklik=988 (29 C) durum=HATA
+
+>> SIM sicaklik = 1400
+t=146 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=HATA
+t=147 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=HATA
+[00:02:28] OLAY: HATA -> ALARM (duman=0.0 %/ft, sicaklik=62 C)
+t=148 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=149 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=150 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+S 14t=151 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+00
+>> SIM sicaklik = 1400
+t=152 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=153 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=154 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=155 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=156 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=157 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=158 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=159 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=160 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=161 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=162 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=163 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=164 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=165 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=166 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=167 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=168 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=169 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=170 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=171 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=172 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=173 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=174 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=175 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=176 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=177 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=178 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=179 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=180 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=181 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=182 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=183 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=184 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=185 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=186 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+t=187 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+Gt=188 duman=50 (0.0 %/ft) sicaklik=1400 (62 C) durum=ALARM
+
+>> SIM kapali, gercek sensorler
+t=189 duman=1013 (1.7 %/ft) sicaklik=1013 (31 C) durum=ALARM
+t=190 duman=1031 (1.7 %/ft) sicaklik=989 (29 C) durum=ALARM
+t=191 duman=1034 (1.7 %/ft) sicaklik=993 (30 C) durum=ALARM
+t=192 duman=1031 (1.7 %/ft) sicaklik=987 (29 C) durum=ALARM
+t=193 duman=1030 (1.7 %/ft) sicaklik=990 (29 C) durum=ALARM
+t=194 duman=1029 (1.7 %/ft) sicaklik=986 (29 C) durum=ALARM
+t=195 duman=1035 (1.7 %/ft) sicaklik=991 (29 C) durum=ALARM
+t=196 duman=1029 (1.7 %/ft) sicaklik=987 (29 C) durum=ALARM
+t=197 duman=1030 (1.7 %/ft) sicaklik=988 (29 C) durum=ALARM
+t=198 duman=1028 (1.7 %/ft) sicaklik=987 (29 C) durum=ALARM
+t=199 duman=1047 (1.8 %/ft) sicaklik=1000 (30 C) durum=ALARM
+t=200 duman=1033 (1.7 %/ft) sicaklik=989 (29 C) durum=ALARM
+t=201 duman=1016 (1.7 %/ft) sicaklik=1006 (31 C) durum=ALARM
+t=202 duman=1038 (1.7 %/ft) sicaklik=994 (30 C) durum=ALARM
+t=203 duman=1034 (1.7 %/ft) sicaklik=991 (29 C) durum=ALARM
+t=204 duman=1036 (1.7 %/ft) sicaklik=991 (29 C) durum=ALARM
+t=205 duman=1035 (1.7 %/ft) sicaklik=991 (29 C) durum=ALARM
+t=206 duman=1037 (1.7 %/ft) sicaklik=994 (30 C) durum=ALARM
+t=207 duman=1025 (1.7 %/ft) sicaklik=992 (29 C) durum=ALARM
+t=208 duman=1032 (1.7 %/ft) sicaklik=990 (29 C) durum=ALARM
+t=209 duman=1032 (1.7 %/ft) sicaklik=988 (29 C) durum=ALARM
+t=210 duman=1027 (1.7 %/ft) sicaklik=987 (29 C) durum=ALARM
+t=211 duman=1014 (1.7 %/ft) sicaklik=1032 (33 C) durum=ALARM
+t=212 duman=1029 (1.7 %/ft) sicaklik=986 (29 C) durum=ALARM
+t=213 duman=1010 (1.7 %/ft) sicaklik=1019 (32 C) durum=ALARM
+t=214 duman=1034 (1.7 %/ft) sicaklik=989 (29 C) durum=ALARM
+t=215 duman=1033 (1.7 %/ft) sicaklik=989 (29 C) durum=ALARM
+t=216 duman=1035 (1.7 %/ft) sicaklik=992 (29 C) durum=ALARM
+t=217 duman=1033 (1.7 %/ft) sicaklik=990 (29 C) durum=ALARM
+t=218 duman=1147 (2.0 %/ft) sicaklik=1102 (38 C) durum=ALARM
+t=219 duman=1229 (2.3 %/ft) sicaklik=1150 (42 C) durum=ALARM
+t=220 duman=1043 (1.8 %/ft) sicaklik=998 (30 C) durum=ALARM
+t=221 duman=1064 (1.8 %/ft) sicaklik=1018 (32 C) durum=ALARM
+t=222 duman=1066 (1.8 %/ft) sicaklik=1020 (32 C) durum=ALARM
+t=223 duman=1183 (2.1 %/ft) sicaklik=1177 (44 C) durum=ALARM
+t=224 duman=1383 (2.7 %/ft) sicaklik=1415 (64 C) durum=ALARM
+t=225 duman=1410 (2.7 %/ft) sicaklik=1374 (60 C) durum=ALARM
+t=226 duman=1314 (2.5 %/ft) sicaklik=1283 (53 C) durum=ALARM
+t=227 duman=1316 (2.5 %/ft) sicaklik=1289 (53 C) durum=ALARM
+t=228 duman=1030 (1.7 %/ft) sicaklik=988 (29 C) durum=ALARM
+t=229 duman=1158 (2.1 %/ft) sicaklik=1087 (37 C) durum=ALARM
+t=230 duman=1156 (2.1 %/ft) sicaklik=1073 (36 C) durum=ALARM
+t=231 duman=1030 (1.7 %/ft) sicaklik=986 (29 C) durum=ALARM
+t=232 duman=1159 (2.1 %/ft) sicaklik=1066 (35 C) durum=ALARM
+t=233 duman=1227 (2.2 %/ft) sicaklik=1149 (42 C) durum=ALARM
+t=234 duman=1226 (2.2 %/ft) sicaklik=1149 (42 C) durum=ALARM
+t=235 duman=1269 (2.4 %/ft) sicaklik=1196 (46 C) durum=ALARM
+t=236 duman=1225 (2.2 %/ft) sicaklik=1145 (42 C) durum=ALARM
+t=237 duman=1229 (2.3 %/ft) sicaklik=1150 (42 C) durum=ALARM
+t=238 duman=1228 (2.2 %/ft) sicaklik=1149 (42 C) durum=ALARM
+t=239 duman=1 (0.0 %/ft) sicaklik=566 (-4 C) durum=ALARM
+t=240 duman=2 (0.0 %/ft) sicaklik=409 (-17 C) durum=ALARM
+t=241 duman=2 (0.0 %/ft) sicaklik=409 (-17 C) durum=ALARM
+t=242 duman=1 (0.0 %/ft) sicaklik=408 (-17 C) durum=ALARM
+t=243 duman=1 (0.0 %/ft) sicaklik=407 (-17 C) durum=ALARM
+t=244 duman=1 (0.0 %/ft) sicaklik=408 (-17 C) durum=ALARM
+t=245 duman=1 (0.0 %/ft) sicaklik=408 (-17 C) durum=ALARM
+t=246 duman=3 (0.0 %/ft) sicaklik=411 (-16 C) durum=ALARM
+t=247 duman=3 (0.0 %/ft) sicaklik=414 (-16 C) durum=ALARM
+t=248 duman=3 (0.0 %/ft) sicaklik=413 (-16 C) durum=ALARM
+t=249 duman=2 (0.0 %/ft) sicaklik=409 (-17 C) durum=ALARM
+t=250 duman=1 (0.0 %/ft) sicaklik=408 (-17 C) durum=ALARM
+t=251 duman=1033 (1.7 %/ft) sicaklik=989 (29 C) durum=ALARM
+t=252 duman=1034 (1.7 %/ft) sicaklik=991 (29 C) durum=ALARM
+t=253 duman=1037 (1.7 %/ft) sicaklik=993 (30 C) durum=ALARM
+t=254 duman=4092 (9.9 %/ft) sicaklik=3028 (194 C) durum=ALARM
+t=255 duman=4091 (9.9 %/ft) sicaklik=3040 (194 C) durum=ALARM
+t=256 duman=4093 (9.9 %/ft) sicaklik=3043 (195 C) durum=ALARM
+t=257 duman=4094 (9.9 %/ft) sicaklik=3044 (195 C) durum=ALARM
+t=258 duman=4093 (9.9 %/ft) sicaklik=3044 (195 C) durum=ALARM
+t=259 duman=4093 (9.9 %/ft) sicaklik=3041 (195 C) durum=ALARM
+t=260 duman=4094 (9.9 %/ft) sicaklik=3044 (195 C) durum=ALARM
+t=261 duman=4093 (9.9 %/ft) sicaklik=3042 (195 C) durum=ALARM
+t=262 duman=4093 (9.9 %/ft) sicaklik=3041 (195 C) durum=ALARM
+t=263 duman=4093 (9.9 %/ft) sicaklik=3044 (195 C) durum=ALARM
+t=264 duman=4093 (9.9 %/ft) sicaklik=3042 (195 C) durum=ALARM
+^Ct=265 duman=4094 (9.9 %/ft) sicaklik=3045 (195 C) durum=ALARM
+t=266 duman=4093 (9.9 %/ft) sicaklik=3039 (194 C) durum=ALARM
+t=267 duman=4094 (9.9 %/ft) sicaklik=3044 (195 C) durum=ALARM
+t=268 duman=4091 (9.9 %/ft) sicaklik=3037 (194 C) durum=ALARM
+t=269 duman=4093 (9.9 %/ft) sicaklik=3041 (195 C) durum=ALARM
+t=270 duman=4093 (9.9 %/ft) sicaklik=3042 (195 C) durum=ALARM
+t=271 duman=4092 (9.9 %/ft) sicaklik=3039 (194 C) durum=ALARM
+t=272 duman=1037 (1.7 %/ft) sicaklik=991 (29 C) durum=ALARM
+t=273 duman=1031 (1.7 %/ft) sicaklik=987 (29 C) durum=ALARM
+t=274 duman=1040 (1.7 %/ft) sicaklik=993 (30 C) durum=ALARM
+t=275 duman=1040 (1.7 %/ft) sicaklik=996 (30 C) durum=ALARM
+t=276 duman=1019 (1.7 %/ft) sicaklik=1015 (31 C) durum=ALARM
+t=277 duman=1039 (1.7 %/ft) sicaklik=995 (30 C) durum=ALARM
+t=278 duman=1024 (1.7 %/ft) sicaklik=989 (29 C) durum=ALARM
+t=279 duman=1031 (1.7 %/ft) sicaklik=990 (29 C) durum=ALARM
+t=280 duman=1032 (1.7 %/ft) sicaklik=989 (29 C) durum=ALARM
+t=281 duman=1044 (1.8 %/ft) sicaklik=1000 (30 C) durum=ALARM
+t=282 duman=1031 (1.7 %/ft) sicaklik=991 (29 C) durum=ALARM
+t=283 duman=1032 (1.7 %/ft) sicaklik=991 (29 C) durum=ALARM
+t=284 duman=1031 (1.7 %/ft) sicaklik=989 (29 C) durum=ALARM
+t=285 duman=1032 (1.7 %/ft) sicaklik=988 (29 C) durum=ALARM
+t=286 duman=1039 (1.7 %/ft) sicaklik=994 (30 C) durum=ALARM
+t=287 duman=1025 (1.7 %/ft) sicaklik=994 (30 C) durum=ALARM
+t=288 duman=1030 (1.7 %/ft) sicaklik=989 (29 C) durum=ALARM
+t=289 duman=1028 (1.7 %/ft) sicaklik=984 (29 C) durum=ALARM
+t=290 duman=1041 (1.7 %/ft) sicaklik=996 (30 C) durum=ALARM
+t=291 duman=1035 (1.7 %/ft) sicaklik=991 (29 C) durum=ALARM
+t=292 duman=1037 (1.7 %/ft) sicaklik=993 (30 C) durum=ALARM
+t=293 duman=1033 (1.7 %/ft) sicaklik=989 (29 C) durum=ALARM
+t=294 duman=1030 (1.7 %/ft) sicaklik=988 (29 C) durum=ALARM
+t=295 duman=1024 (1.7 %/ft) sicaklik=993 (30 C) durum=ALARM
+t=296 duman=1035 (1.7 %/ft) sicaklik=989 (29 C) durum=ALARM
+t=297 duman=1036 (1.7 %/ft) sicaklik=993 (30 C) durum=ALARM
+t=298 duman=1033 (1.7 %/ft) sicaklik=992 (29 C) durum=ALARM
+t=299 duman=1031 (1.7 %/ft) sicaklik=989 (29 C) durum=ALARM
+t=300 duman=1023 (1.7 %/ft) sicaklik=995 (30 C) durum=ALARM
+t
